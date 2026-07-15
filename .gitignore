@@ -1,0 +1,44 @@
+# Arduino IDE
+*.hex
+*.eep
+*.lss
+*.map
+*.sym
+*.o
+*.elf
+
+# Arduino build output
+build/
+*.build/
+
+# Arduino libraries (uncomment if you want to include them)
+# libraries/
+
+# IDE files
+.vscode/
+*.code-workspace
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+# Arduino specific
+*.ino.compiled
+*.ino.with_bootloader.hex
